@@ -4,7 +4,7 @@ npm::name: "@fnet/form-fields"
 s::repo.url: https://github.com/fnetai/form-fields.git
 
 features:
-  s::runtime.type: node
+  s::runtime.type: bun
   cli: false
   app: false
 
